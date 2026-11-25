@@ -6,11 +6,11 @@ from numpy import unique
 from sand.sample_product import products
 from sand._cli_cfg import SearchCfg
 
-from core import log
-from core.import_utils import import_module
-from core.ascii_table import ascii_table
-from core.table import read_csv
-from core.fuzzy import search
+from hygeos_core import log
+from hygeos_core.import_utils import import_module
+from hygeos_core.ascii_table import ascii_table
+from hygeos_core.table import read_csv
+from hygeos_core.fuzzy import search
 
 
 def entry():

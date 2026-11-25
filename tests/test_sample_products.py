@@ -1,5 +1,5 @@
 from sand.sample_product import products
-from core.table import read_csv
+from hygeos_core.table import read_csv
 from pathlib import Path
 
 

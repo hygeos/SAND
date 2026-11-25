@@ -1,4 +1,4 @@
-from core.log import rgb
+from hygeos_core.log import rgb
 
 
 class SearchCfg:

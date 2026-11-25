@@ -5,7 +5,7 @@ from re import search, fullmatch
 # from hashlib import blake2b
 from pathlib import Path
 from numpy import log2
-from core import log
+from hygeos_core import log
 
 
 def check_name_contains(name: str, elements: list[str]) -> bool:

@@ -2,7 +2,7 @@ from sand.copernicus_dataspace import DownloadCDSE
 from sand.sample_product import products
 from sand.constraint import _change_lon_convention
 
-from core.table import read_csv
+from hygeos_core.table import read_csv
 from shapely import Point, Polygon
 from pathlib import Path
 

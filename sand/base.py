@@ -7,9 +7,9 @@ from pathlib import Path
 from sand.constraint import Time, Name, GeoType
 from sand.results import Collection, SandQuery, SandProduct
 from sand.utils import end_of_day
-from core.table import read_csv
-from core.tools import only
-from core import log
+from hygeos_core.table import read_csv
+from hygeos_core.tools import only
+from hygeos_core import log
 
 import requests
 import ssl

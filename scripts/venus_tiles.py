@@ -7,7 +7,7 @@ from datetime import timedelta, datetime
 from argparse import ArgumentParser
 from sand.constraint import Time
 from sand.cnes import DownloadCNES
-from core import log
+from hygeos_core import log
 
 
 parser = ArgumentParser()

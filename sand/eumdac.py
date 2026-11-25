@@ -11,11 +11,11 @@ from sand.base import raise_api_error, RequestsError, BaseDownload
 from sand.results import SandQuery, SandProduct
 from sand.utils import write
 
-from core import log
-from core.table import read_xml
-from core.network.auth import get_auth
-from core.geo.product_name import get_pattern, get_level
-from core.files import filegen, uncompress
+from hygeos_core import log
+from hygeos_core.table import read_xml
+from hygeos_core.network.auth import get_auth
+from hygeos_core.geo.product_name import get_pattern, get_level
+from hygeos_core.files import filegen, uncompress
 
 
 class DownloadEumDAC(BaseDownload):

@@ -4,10 +4,10 @@ from tempfile import TemporaryDirectory
 from urllib.parse import urlencode
 from re import match
 
-from core import log
-from core.files import filegen
-from core.table import read_xml
-from core.geo.product_name import get_pattern, get_level
+from hygeos_core import log
+from hygeos_core.files import filegen
+from hygeos_core.table import read_xml
+from hygeos_core.geo.product_name import get_pattern, get_level
 
 from sand.utils import write, drop_extension
 from sand.constraint import Time, Geo, GeoType, Name

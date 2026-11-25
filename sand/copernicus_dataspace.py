@@ -10,11 +10,11 @@ from sand.utils import write, check_name_glob
 from sand.constraint import Time, Geo, GeoType, Name
 from sand.results import SandQuery, SandProduct
 
-from core import log
-from core.files import filegen
-from core.network.auth import get_auth
-from core.files.uncompress import uncompress
-from core.geo.product_name import get_pattern, get_level
+from hygeos_core import log
+from hygeos_core.files import filegen
+from hygeos_core.network.auth import get_auth
+from hygeos_core.files.uncompress import uncompress
+from hygeos_core.geo.product_name import get_pattern, get_level
 
 
 class DownloadCDSE(BaseDownload):

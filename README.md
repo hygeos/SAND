@@ -68,7 +68,7 @@ The following example illustrate the code needed to download LANDSAT-7 acquisiti
 
 ```python
 from sand.usgs import DownloadUSGS
-from core.cache import cache_dataframe
+from hygeos_core.files.cache import cache_dataframe
 from datetime import datetime
 from shapely import Point
 

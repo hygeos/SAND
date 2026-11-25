@@ -5,7 +5,7 @@ This script aims to identify when CDSE account ban occurs
 
 from sand.copernicus_dataspace import DownloadCDSE
 from sand.constraint import Time, Geo
-from core import log
+from hygeos_core import log
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 

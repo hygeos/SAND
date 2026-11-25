@@ -1,8 +1,8 @@
 from sand.sample_product import products
 from tempfile import TemporaryDirectory
 from contextlib import contextmanager
-from core.import_utils import import_module
-from core import env
+from hygeos_core.import_utils import import_module
+from hygeos_core import env
 
 import argparse
 

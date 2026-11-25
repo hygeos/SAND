@@ -7,10 +7,10 @@ from sand.base import BaseDownload, raise_api_error, check_too_many_matches
 from sand.results import SandQuery, SandProduct
 from sand.utils import write, get_compression_suffix
 
-from core import log
-from core.network.auth import get_auth
-from core.files.fileutils import filegen
-from core.files.uncompress import uncompress
+from hygeos_core import log
+from hygeos_core.network.auth import get_auth
+from hygeos_core.files.fileutils import filegen
+from hygeos_core.files.uncompress import uncompress
 
 
 # [SOURCE] https://github.com/olivierhagolle/theia_download/tree/master

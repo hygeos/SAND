@@ -1,7 +1,7 @@
 from tempfile import TemporaryDirectory
 from sand.eumdac import DownloadEumDAC
 from sand.sample_product import products
-from core.monitor import Chrono
+from hygeos_core.monitor import Chrono
 import pytest
 
 

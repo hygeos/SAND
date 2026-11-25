@@ -1,6 +1,6 @@
 import pandas as pd
-from core.files.cache import cachefunc
-from core.ascii_table import ascii_table
+from hygeos_core.files.cache import cachefunc
+from hygeos_core.ascii_table import ascii_table
 from dataclasses import dataclass, asdict
 from typing import Iterable, Literal
 from pathlib import Path

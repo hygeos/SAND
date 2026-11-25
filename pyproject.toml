@@ -16,7 +16,7 @@ dependencies = [
 
 [project.optional-dependencies]
 git = [
-    "core @ git+https://github.com/hygeos/core.git"
+    "hygeos-core @ git+https://github.com/hygeos/hygeos-core.git"
 ]
 
 [project.scripts]

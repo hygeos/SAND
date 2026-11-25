@@ -1,7 +1,7 @@
 from typing import Literal, List, TypeAlias
 from datetime import datetime, date
 from shapely import to_wkt, Polygon
-from core import log
+from hygeos_core import log
 from sand.utils import (
     check_name_contains,
     check_name_endswith,

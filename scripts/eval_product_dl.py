@@ -1,8 +1,8 @@
 from sand.constraint import Time
 from sand.sample_product import products
 from tempfile import TemporaryDirectory
-from core.import_utils import import_module
-from core import log
+from hygeos_core.import_utils import import_module
+from hygeos_core import log
 import argparse
 
 log.set_lvl(log.lvl.WARNING)

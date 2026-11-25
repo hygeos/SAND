@@ -4,10 +4,10 @@ from datetime import datetime
 from random import choice
 from string import ascii_lowercase
 
-from core import log
-from core.network.auth import get_auth
-from core.files import filegen, uncompress
-from core.geo.product_name import get_pattern, get_level
+from hygeos_core import log
+from hygeos_core.network.auth import get_auth
+from hygeos_core.files import filegen, uncompress
+from hygeos_core.geo.product_name import get_pattern, get_level
 
 from sand.constraint import Time, Geo, GeoType, Name
 from sand.base import raise_api_error, BaseDownload, check_too_many_matches
